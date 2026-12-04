@@ -1,9 +1,8 @@
 ---
 layout: page
-# Draft: not built on the live site. Preview with `bundle exec jekyll serve --unpublished`.
 published: false
-title: "Spatiotemporal quenches"
-description: "Exact theory of the energy, entanglement and correlations left by mass fronts moving faster than light through lattice chains."
+title: "Revisiting superluminal quenches"
+description: "Exact theory of the energy, entanglement and correlations left by mass fronts moving faster than light through quantum fields."
 img: assets/img/projects/superluminal-fronts/thumbnail.png
 importance: 2
 category: physics
