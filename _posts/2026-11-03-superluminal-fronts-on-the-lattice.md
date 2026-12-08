@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "Superluminal fronts on the lattice"
 description: "An exact theory of superluminal quenches in free lattice chains."
 date: 2026-11-03
