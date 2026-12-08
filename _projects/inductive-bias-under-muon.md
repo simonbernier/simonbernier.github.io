@@ -1,7 +1,5 @@
 ---
 layout: page
-# Draft: not built on the live site. Preview with `bundle exec jekyll serve --unpublished`.
-published: false
 title: "Inductive Bias under Muon"
 description: "Training dynamics as a route to theoretical alignment work."
 importance: 3

@@ -1,7 +1,5 @@
 ---
 layout: page
-# Draft: not built on the live site. Preview with `bundle exec jekyll serve --unpublished`.
-published: false
 title: "Evaluation Awareness in OLMo 3"
 description: "Replicating evaluation-awareness results across OLMo 3's training checkpoints."
 importance: 4

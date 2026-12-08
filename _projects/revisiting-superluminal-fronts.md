@@ -1,6 +1,5 @@
 ---
 layout: page
-published: false
 title: "Revisiting superluminal quenches"
 description: "Exact theory of the energy, entanglement and correlations left by mass fronts moving faster than light through quantum fields."
 img: assets/img/projects/superluminal-fronts/thumbnail.png

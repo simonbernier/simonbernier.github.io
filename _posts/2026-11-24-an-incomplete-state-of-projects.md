@@ -1,6 +1,5 @@
 ---
 layout: post
-published: false
 title: "An Incomplete State of Projects"
 description: "A preview of what I'm currently working on."
 date: 2026-11-24

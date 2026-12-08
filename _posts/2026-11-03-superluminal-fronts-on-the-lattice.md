@@ -1,7 +1,5 @@
 ---
 layout: post
-# view draft with `bundle exec jekyll serve --unpublished`
-published: false
 title: "Superluminal fronts on the lattice"
 description: "An exact theory of superluminal quenches in free lattice chains."
 date: 2026-11-03
@@ -21,7 +19,7 @@ _styles: |
   .post pre, .post pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
 ---
 
-*This is the detailed write-up for [Spatiotemporal quenches]({% link _projects/superluminal-fronts.md %}). The code, data and figures are in the [project repository]({{ page.repo }}/).*
+*This is the detailed write-up for [Spatiotemporal quenches]({% link _projects/revisiting-superluminal-fronts.md %}). The code, data and figures are in the [project repository]({{ page.repo }}/).*
 
 <!-- TODO: opening paragraph for a general physics audience: what a spatiotemporal quench is and why fronts faster than light are interesting. -->
 

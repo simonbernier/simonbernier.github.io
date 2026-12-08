@@ -1,6 +1,5 @@
 ---
 layout: page
-published: false # Preview with `bundle exec jekyll serve --unpublished`.
 title: "Filler Token Uplift in DeepSeek V4 Flash"
 description: "Using a Jacobian lens to read how filler tokens help models perform better fact composition tasks."
 importance: 2

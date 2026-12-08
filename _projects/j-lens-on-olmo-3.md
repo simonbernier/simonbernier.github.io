@@ -1,7 +1,5 @@
 ---
 layout: page
-# Draft: not built on the live site. Preview with `bundle exec jekyll serve --unpublished`.
-published: false
 title: "Fitting a J-lens on OLMo 3"
 description: "A Jacobian lens for OLMo 3, to study how evaluation awareness changes during RL post-training."
 importance: 5
