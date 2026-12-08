@@ -76,17 +76,6 @@ ninja.data = [{
             window.location.href = "/blog/2026/an-incomplete-state-of-projects/";
           
         },
-      },{id: "post-superluminal-fronts-on-the-lattice",
-        
-          title: "Superluminal fronts on the lattice",
-        
-        description: "An exact theory of superluminal quenches in free lattice chains.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/superluminal-fronts-on-the-lattice/";
-          
-        },
       },{id: "post-a-critique-of-instrumentaleval",
         
           title: "A Critique of InstrumentalEval",
