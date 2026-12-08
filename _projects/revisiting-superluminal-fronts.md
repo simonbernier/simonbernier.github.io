@@ -12,7 +12,6 @@ _styles: |
 ---
 
 <div class="project-links">
-  <a href="{% post_url 2026-11-03-superluminal-fronts-on-the-lattice %}"><i class="fa-solid fa-file-lines"></i>Full write-up</a>
   <a href="{{ page.repo }}"><i class="fa-brands fa-github"></i>Code on GitHub</a>
 </div>
 
@@ -32,4 +31,4 @@ On a lattice, neither region is flat. I built an exact theory of what replaces t
     End-of-quench energy profiles for the Ising chain (top) and the boson chain (bottom) at v = 1.2, 1.5, 2 and 3. Solid: exact lattice evolution. Dashed: the ballistic prediction of the exact single-front theory.
 </div>
 
-**[Read the full write-up →]({% post_url 2026-11-03-superluminal-fronts-on-the-lattice %})**
+*The full write-up will be published later.*
