@@ -65,7 +65,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-a-critique-of-instrumentaleval",
+        },{id: "post-an-incomplete-state-of-projects",
+        
+          title: "An Incomplete State of Projects",
+        
+        description: "A preview of what I&#39;m currently working on.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/an-incomplete-state-of-projects/";
+          
+        },
+      },{id: "post-superluminal-fronts-on-the-lattice",
+        
+          title: "Superluminal fronts on the lattice",
+        
+        description: "An exact theory of superluminal quenches in free lattice chains.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/superluminal-fronts-on-the-lattice/";
+          
+        },
+      },{id: "post-a-critique-of-instrumentaleval",
         
           title: "A Critique of InstrumentalEval",
         
@@ -81,6 +103,31 @@ ninja.data = [{
           description: "Replicating results of a benchmark on instrumental convergence.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/a-critique-of-InstrumentalEval/";
+            },},{id: "projects-evaluation-awareness-in-olmo-3",
+          title: 'Evaluation Awareness in OLMo 3',
+          description: "Replicating evaluation-awareness results across OLMo 3&#39;s training checkpoints.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/eval-awareness-in-olmo-3/";
+            },},{id: "projects-filler-token-uplift-in-deepseek-v4-flash",
+          title: 'Filler Token Uplift in DeepSeek V4 Flash',
+          description: "Using a Jacobian lens to read how filler tokens help models perform better fact composition tasks.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/filler-token-uplift/";
+            },},{id: "projects-inductive-bias-under-muon",
+          title: 'Inductive Bias under Muon',
+          description: "Training dynamics as a route to theoretical alignment work.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/inductive-bias-under-muon/";
+            },},{id: "projects-fitting-a-j-lens-on-olmo-3",
+          title: 'Fitting a J-lens on OLMo 3',
+          description: "A Jacobian lens for OLMo 3, to study how evaluation awareness changes during RL post-training.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/j-lens-on-olmo-3/";
+            },},{id: "projects-revisiting-superluminal-quenches",
+          title: 'Revisiting superluminal quenches',
+          description: "Exact theory of the energy, entanglement and correlations left by mass fronts moving faster than light through quantum fields.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/revisiting-superluminal-fronts/";
             },},{
         id: 'social-email',
         title: 'email',
